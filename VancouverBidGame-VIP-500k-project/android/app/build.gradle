@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.vancouverbid.game'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.vancouverbid.game.sponsor'
+        minSdk 24
+        targetSdk 34
+        versionCode 4
+        versionName '1.2'
+    }
+    // игра берётся прямо из общей папки www — копировать ничего не нужно
+    sourceSets { main { assets.srcDirs = ['../../www'] } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
